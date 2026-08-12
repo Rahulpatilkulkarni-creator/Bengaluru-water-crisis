@@ -1,0 +1,244 @@
+ward_name,borewell_count,rank,is_critical
+Kuvempunagar,110,1,True
+Bande Mutt,106,2,False
+Rajarajeshwari Nagar,104,3,False
+Nalvadi Krishnaraja Wadior Park,93,4,False
+Rajagopal Nagar,89,5,False
+T Dasarahalli,87,6,True
+Binnipete,83,7,True
+Ullal,81,8,True
+Chokkasandra,81,9,True
+Kengeri,81,10,False
+Kammagondanahalli,78,11,False
+Vijayanagara Krishnadevaraya,77,12,False
+Dodda Bommasandra,77,13,True
+Rajeshwari Nagar,76,14,True
+Vijayanagar,76,15,False
+Sir M. Vishweshwaraiah,76,16,False
+Kempapura Agrahara,76,17,True
+Kempapura,74,18,True
+Hudi,74,19,True
+Kamakshipalya,73,20,False
+Kodigehalli,73,21,False
+Rajaji Nagar,72,22,False
+Kempegowda Ward,71,23,False
+Vidyaranyapura,69,24,False
+Bapuji Nagar,68,25,True
+A Narayanapura,67,26,True
+Ejipura,67,27,True
+Someshwara Ward,67,28,False
+Yelahanka Satellite Town,67,29,False
+Nelagadderanahalli,67,30,False
+Byatarayanapura,66,31,False
+Chunchaghatta,66,32,True
+Lakshmi Devi Nagar,65,33,False
+Defence Colony,64,34,False
+Mallasandra,64,35,True
+Dayananda Nagar,63,36,True
+Ranadheera Kanteerava,61,37,True
+Jnana Bharathi,61,38,False
+Jakkuru,60,39,True
+Vijinapura,59,40,True
+Dodda Nekkundi,58,41,False
+Nagavara,57,42,True
+Muneshwara Nagar,56,43,True
+Mahadevapura,56,44,True
+Hemmigepura,54,45,False
+Hegganahalli,53,46,False
+Dr. Raj Kumar Ward,53,47,False
+Kogilu,53,48,True
+Kaval Bairasandra,52,49,True
+Yelachenahalli,51,50,True
+Bagalakunte,51,51,True
+Kushal Nagar,51,52,True
+Jai Maruthinagara,51,53,False
+Puttenahalli - Sarakki Lake,50,54,False
+Atturu Layout,49,55,False
+RBI layout,49,56,False
+Hosahalli,48,57,True
+Whitefield,48,58,True
+Bellanduru,47,59,False
+Veeramadakari,47,60,False
+Maruthi Mandir ward,47,61,True
+Marappana Palya,47,62,False
+Jagajivanaram Nagar,46,63,True
+Nandini Layout,46,64,True
+Mudalapalya,46,65,True
+Sunkadakatte,46,66,True
+Cottonpete,43,67,False
+Radhakrishna Temple Ward,43,68,False
+Agaram,43,69,False
+Subramanyapura,42,70,False
+Hosakerehalli,42,71,True
+Ramamurthy Nagara,42,72,False
+Puneet Rajkumar,41,73,False
+Sanjaya Nagar,40,74,True
+Mahalakshimpuram,40,75,True
+Veerabhadranagar,39,76,False
+Vijnana Nagar,38,77,False
+Devara Jeevanahalli,38,78,False
+K R Puram,37,79,False
+Jaraganahalli,37,80,True
+Govindaraja Nagar,36,81,False
+Shivanagara,36,82,False
+Sriramamandir,36,83,False
+Amrutahalli,35,84,False
+Vrisabhavathi Nagar,35,85,True
+Chalavadipalya,34,86,True
+Konanakunte,34,87,False
+Mattikere,34,88,False
+Hanumanth Nagar,34,89,True
+Shankar Matt,34,90,True
+Basaveshwara Nagar,34,91,False
+Lal Bahadur Nagar,34,92,False
+Veera Sindhura Lakshamana,33,93,False
+Agrahara Dasarahalli,33,94,False
+Kadugodi,33,95,False
+Marathahalli,32,96,True
+Rupenaagrahara,32,97,False
+Kaveripura,32,98,True
+Azad Nagar,31,99,True
+Shakthi Ganapathi Nagar,31,100,True
+Medahalli,31,101,True
+Chowdeswari Ward,30,102,False
+AECS Layout,30,103,False
+Ganga Nagar,29,104,False
+Devasandra,29,105,False
+Nagapura,29,106,False
+Uttarahalli,29,107,False
+Avalahalli,29,108,True
+Srinagar,28,109,True
+Lakkasandra,27,110,False
+Munnekollala,27,111,False
+Hampi Nagar,27,112,False
+HSR - Singasandra,27,113,False
+Shantala Nagar,26,114,False
+Chandra Layout,26,115,False
+Dattatreya Temple,26,116,False
+Anjanapura,25,117,False
+Chanakya,24,118,True
+Peenya,24,119,False
+Srinivasa Nagar,24,120,False
+Koramangala,24,121,False
+Vannarapete,24,122,False
+Prakash Nagar,24,123,False
+Nagarabhavi,23,124,True
+Hongasandra,23,125,True
+Adugodi,22,126,False
+Jakkasandra,22,127,False
+Chatrapati Shivaji,22,128,False
+S K Garden,22,129,False
+Jogupalya,22,130,False
+Hoysala Nagar,22,131,False
+Vidyapeeta ward,21,132,False
+C V Raman Nagar,21,133,False
+Chamrajapet,20,134,False
+Vinayakanagar,20,135,True
+Domlur,20,136,False
+Padarayanapura,20,137,False
+J P Park,20,138,False
+Kanneshwara Rama,19,139,False
+Chickpete,19,140,False
+Bommanahalli,19,141,True
+Agara,19,142,False
+Hebbala,19,143,True
+Nayandahalli,19,144,False
+Deen Dayalu Ward,19,145,False
+Malleswaram,18,146,False
+Sagayarapuram,18,147,False
+Basavanagudi,18,148,False
+Mangammanapalya,18,149,True
+Gali Anjenaya Temple ward,18,150,False
+Pulikeshinagar,18,151,False
+Hagadur,18,152,False
+Garudachar Playa,18,153,False
+Maruthi Seva Nagar,17,154,False
+Neelasandra,17,155,True
+Byrasandra,17,156,False
+Shakambari Nagar,17,157,False
+Devaraj Urs Nagar,17,158,True
+Sudham Nagara,16,159,False
+Shettihalli,16,160,True
+New Thippasandra,16,161,True
+Katriguppe,15,162,True
+Vishveshwara Puram,15,163,False
+Marenahalli,15,164,False
+Tilak Nagar,14,165,True
+BTM Layout,14,166,True
+Ulsoor,14,167,False
+Old Thippasandra,14,168,False
+Devarachikkanahalli,14,169,False
+Hombegowda Nagara,14,170,False
+Kamakya Nagar,13,171,True
+Ibluru,13,172,False
+Umamaheshwara Ward,13,173,False
+Yediyur,13,174,False
+Vasanthpura,13,175,False
+HAL Airport,13,176,False
+Suddagunte Palya,12,177,False
+Konena Agrahara,12,178,False
+Kammanahalli,12,179,True
+Girinagar,12,180,False
+Arakere,11,181,False
+Hulimavu,11,182,False
+N S Palya,11,183,False
+Venkateshpura,11,184,True
+Kalkere,11,185,True
+Vishwanath Nagenahalli,10,186,True
+Jeevanbhima Nagar,10,187,False
+Bilekhalli,10,188,False
+Aramane Nagara,9,189,False
+Ashoka Pillar,9,190,False
+Kacharkanahalli,8,191,False
+Belathur,8,192,True
+Kadugondanahalli,8,193,False
+Dharmaraya Swamy Temple Ward,8,194,False
+Manorayanapalya,8,195,False
+Hennur,8,196,False
+Madivala,8,197,False
+Jayachamarajendra  Nagar,7,198,False
+Jalakanteshwara Nagara,7,199,False
+Shanthi Nagar,7,200,False
+Lingarajapura,6,201,True
+Gayithri Nagar,6,202,False
+Ramaswamy Palya,6,203,False
+Okalipuram,6,204,False
+J P Nagar,6,205,False
+Sampangiram Nagar,5,206,False
+Sarakki,5,207,False
+Banashankari Temple ward,4,208,False
+Sunkenahalli,4,209,False
+Subramanya Nagar,4,210,False
+Gandhinagar,4,211,True
+Kumaraswamy Layout,4,212,False
+Chamundi Nagara,4,213,True
+Banasavadi,3,214,False
+Ganesh Mandir ward,3,215,False
+Basavanapura,3,216,False
+Kadu Malleshwara,3,217,False
+Jayamahal,3,218,True
+Someshwara Nagar,2,219,False
+Vikram Nagar,2,220,False
+Rajamahal Guttahalli,2,221,False
+Vidyamanyanagar,2,222,False
+Subhash Nagar,2,223,True
+Vasanth Nagar,2,224,False
+Dodda Bidarakallu,2,225,True
+Gurappanapalya,2,226,False
+HRBR Layout,1,227,False
+Attiguppe,1,228,False
+Gottigere,1,229,True
+Herohalli,1,230,True
+Begur,1,231,False
+New Bayappanahalli,1,232,True
+Thanisandra,1,233,False
+Varthuru,1,234,False
+Doddagollarahatti,0,235,False
+Kalena Agrahara,0,236,False
+Horamavu,0,237,True
+Babusab Palya,0,238,False
+Bharathi Nagar,0,239,False
+Kudlu,0,240,False
+Padmanabha Nagar,0,241,False
+Doddakanahalli,0,242,False
+Naganathapura,0,243,False
