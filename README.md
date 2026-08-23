@@ -8,14 +8,14 @@ An end-to-end data analysis project investigating the relationship between Benga
 
 ## The Question
 
-Bengaluru is facing a well-documented groundwater crisis. This project asks: **does historical lake loss actually predict where groundwater stress is worst today** — and can a simple, publicly available proxy (borewell density) reliably identify the wards facing the greatest risk?
+Bengaluru is facing a well-documented groundwater crisis. This project asks: **does historical lake loss actually predict where groundwater stress is worst today** - and can a simple, publicly available proxy (borewell density) reliably identify the wards facing the greatest risk?
 
 ## Key Findings
 
 - **1,521 water bodies** existed historically across Bengaluru Metropolitan Area (BMA); **824 (54%) are now disused**, though this accounts for only ~11% of total historical water-body *area* — smaller lakes vanish far more often than large ones.
-- **Kasaba hobli is the most severe case**: 85.7% of its water bodies are disused, accounting for **463 acres lost across 23 named lakes** — now roads, housing, and a BMTC bus terminal, among other conversions.
-- Citywide, disused water bodies were most often converted into **buildings/housing (540 acres)** and **roads (375 acres)** — together over 900 acres of historical lake area.
-- **Disused percentage correlates strongly with acreage lost** (Pearson r = 0.77, p = 0.002, n=13 hoblis), and this relationship **strengthens** after controlling for hobli size (partial r = 0.81, p = 0.001) — ruling out the obvious confound that bigger hoblis simply have more of everything.
+- **Kasaba hobli is the most severe case**: 85.7% of its water bodies are disused, accounting for **463 acres lost across 23 named lakes** - now roads, housing, and a BMTC bus terminal, among other conversions.
+- Citywide, disused water bodies were most often converted into **buildings/housing (540 acres)** and **roads (375 acres)** - together over 900 acres of historical lake area.
+- **Disused percentage correlates strongly with acreage lost** (Pearson r = 0.77, p = 0.002, n=13 hoblis), and this relationship **strengthens** after controlling for hobli size (partial r = 0.81, p = 0.001) - ruling out the obvious confound that bigger hoblis simply have more of everything.
 - **Borewell density is a statistically significant, though imperfect, predictor of official groundwater-critical status.** Wards in the top third by borewell density are **47.5% likely to be on BWSSB/IISc's official critical-wards list**, versus a 32.9% citywide baseline (binomial test, p = 0.0047).
 
 ## Data Sources
